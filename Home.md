@@ -25,6 +25,13 @@ Features | Docs | Status | Help Center
 
  ***
 
+### Download
+
+Windows | Mac | Linux | Android | İos 
+
+
+ ***
+
 ### Social Media Platforms
 
 |  Facebook |  İnstagram  |  Twitter  | Discord(community) | 
